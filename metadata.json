@@ -1,0 +1,8 @@
+
+{
+  "name": "Tomauno Model's - Asistencia Pro",
+  "description": "Sistema de gestión de asistencia con reconocimiento facial y PIN para Tomauno Model's.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
